@@ -1,0 +1,1481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kefpreneur — Technical Explainer | AI, Automation &amp; Workflows</title>
+  <meta name="description" content="Kefpreneur helps businesses automate repetitive operations using AI and workflows, and helps AI &amp; SaaS companies make complex products effortless to understand, adopt, and use." />
+  <meta name="theme-color" content="#dde9f1" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Kefpreneur — Technical Explainer | AI, Automation &amp; Workflows" />
+  <meta property="og:description" content="AI workflow automation, technical documentation, API guides, and product education built for clarity and measurable adoption." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./assets/favicon.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="apple-touch-icon" href="./assets/favicon.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+
+  <!-- =====================================================================
+       ATMOSPHERIC HERO FRAME (Blended with #dde9f1 Brand Palette)
+       ===================================================================== -->
+  <div class="hero-atmosphere" id="top">
+    <div class="container-wide">
+      <div class="hero-frame">
+
+        <!-- Header inside Hero Frame -->
+        <header class="site-header">
+          <a href="./" class="brand-mark" aria-label="Kefpreneur Home">
+            <span class="brand-mark-badge">
+              <img src="./assets/favicon.png" alt="Kef portrait" />
+            </span>
+            <span>
+              Kefpreneur
+              <span class="brand-sub">AI · Automation · Workflows</span>
+            </span>
+          </a>
+
+          <nav class="nav-links" aria-label="Primary Navigation">
+            <a href="#top" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+
+            <div class="nav-dropdown" data-dropdown>
+              <button type="button" class="nav-link" data-dropdown-trigger aria-expanded="false">
+                Services
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div class="dropdown-panel" role="menu">
+                <a href="#services" class="dropdown-item" data-service-jump="business-automation">
+                  <strong>Business Automation</strong>
+                  <span>LeadFlow, connected workflows, AI assistants &amp; maintenance</span>
+                </a>
+                <a href="#services" class="dropdown-item" data-service-jump="technical-writing">
+                  <strong>Technical Writing</strong>
+                  <span>Product docs, API documentation &amp; knowledge bases</span>
+                </a>
+                <a href="#services" class="dropdown-item" data-service-jump="product-education">
+                  <strong>Product Education</strong>
+                  <span>Product-led content &amp; technical product storytelling</span>
+                </a>
+                <a href="#services" class="dropdown-item" data-service-jump="user-education">
+                  <strong>User Education</strong>
+                  <span>Workflow guides &amp; hands-on product tutorials</span>
+                </a>
+              </div>
+            </div>
+
+            <a href="#case-studies" class="nav-link">Case Studies</a>
+            <a href="./faq/" class="nav-link">FAQ</a>
+            <a href="./contact/" class="nav-link">Contact</a>
+          </nav>
+
+          <div class="header-cta">
+            <a href="https://calendly.com/kefpreneur/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              Book a Call
+            </a>
+          </div>
+
+          <button type="button" class="mobile-toggle" data-mobile-toggle aria-label="Open menu" aria-expanded="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </header>
+
+        <!-- Hero Centerpiece -->
+        <section class="hero-content">
+          <div class="hero-pill">
+            <span class="eyebrow-dot"></span>
+            Technical Explainer &nbsp;|&nbsp; AI • Automation • Workflows
+          </div>
+
+          <h1 class="hero-title">
+            Smarter Workflows, Seamlessly<br />
+            <span class="serif-accent">Automated &amp; Explained.</span>
+          </h1>
+
+          <p class="hero-lead">
+            I help businesses automate repetitive operations with AI and connected workflows—and help AI &amp; SaaS companies turn complex products into clear documentation, tutorials, and education that drives adoption.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://calendly.com/kefpreneur/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+              Book a Free Discovery Call
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </a>
+            <a href="./contact/" class="btn btn-soft btn-lg">
+              Request a Consultation
+            </a>
+          </div>
+
+          <div class="hero-micro-proof">
+            <span>✓ 200K+ Medium Views</span>
+            <span>✓ 12+ AI &amp; SaaS Collaborations</span>
+            <span>✓ Remote Worldwide</span>
+          </div>
+        </section>
+
+        <!-- Floating Visual Trio over #dde9f1 Mist -->
+        <div class="hero-stage" aria-hidden="true">
+          <svg class="stage-connectors" viewBox="0 0 1080 340" fill="none" preserveAspectRatio="none">
+            <path d="M 332 230 C 370 165, 380 285, 418 220" stroke="#0b192c" stroke-width="1.6" stroke-linecap="round" opacity="0.65" />
+            <path d="M 692 215 C 730 275, 745 145, 785 182" stroke="#0b192c" stroke-width="1.6" stroke-linecap="round" opacity="0.65" />
+          </svg>
+
+          <!-- Left Tilted Stack Integration Card -->
+          <div class="float-card float-card-left">
+            <div class="mini-hub">
+              <div class="mini-node">Make</div>
+              <div class="mini-node">n8n</div>
+              <div class="mini-node">OpenAI</div>
+              <div class="mini-node">Airtable</div>
+              <div class="mini-node core">KEF</div>
+              <div class="mini-node">HubSpot</div>
+            </div>
+            <div class="float-card-title">Automate operations end-to-end</div>
+            <p class="float-card-desc">Connect forms, CRMs, APIs, and AI assistants so manual handoffs disappear.</p>
+          </div>
+
+          <!-- Center Metrics / Proof Card -->
+          <div class="float-card float-card-center">
+            <div class="metric-header">
+              <span>Proven Clarity &amp; Execution</span>
+              <span style="font-family:var(--font-mono); font-size:11px; color:var(--ink-500);">LIVE IMPACT</span>
+            </div>
+            <div class="metric-row">
+              <svg class="sparkline" viewBox="0 0 80 32" fill="none">
+                <path d="M2 24 C14 24, 16 14, 28 18 C40 22, 46 8, 58 11 C68 14, 72 5, 78 4" stroke="#0b192c" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+              <div style="text-align:right;">
+                <div class="metric-value">200K+</div>
+                <div class="metric-label">Medium article views</div>
+              </div>
+            </div>
+            <div class="metric-row">
+              <svg class="sparkline" viewBox="0 0 80 32" fill="none">
+                <path d="M2 26 C16 20, 22 24, 34 15 C46 7, 56 16, 78 6" stroke="#6b99ba" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+              <div style="text-align:right;">
+                <div class="metric-value">12+</div>
+                <div class="metric-label">AI &amp; SaaS brands featured</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Dual Focus Cards -->
+          <div class="float-stack-right">
+            <div class="float-card">
+              <div class="pill-card-inner">
+                <div class="pill-card-icon">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                </div>
+                <div>
+                  <div class="pill-card-label">PRODUCT EDUCATION</div>
+                  <div class="pill-card-sub">Docs, APIs, guides &amp; storytelling</div>
+                </div>
+              </div>
+            </div>
+            <div class="float-card">
+              <div class="pill-card-inner">
+                <div class="pill-card-icon ice">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                </div>
+                <div>
+                  <div class="pill-card-label">AI WORKFLOWS</div>
+                  <div class="pill-card-sub">LeadFlow, ops &amp; AI assistants</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" data-mobile-drawer role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <a href="./" class="brand-mark">
+          <span class="brand-mark-badge"><img src="./assets/favicon.png" alt="Kef" /></span>
+          <span>Kefpreneur</span>
+        </a>
+        <button type="button" class="modal-close" data-mobile-close aria-label="Close menu">✕</button>
+      </div>
+      <div class="mobile-nav-list">
+        <a href="#top">Home</a>
+        <a href="#about">About &amp; Intro Video</a>
+        <a href="#trusted">Trusted By</a>
+        <a href="#services">Services &amp; Pricing</a>
+        <a href="#how-i-work">How I Work</a>
+        <a href="#case-studies">Case Studies</a>
+        <a href="./case-studies/">Full Case Studies Library</a>
+        <a href="#projects">Ongoing Projects</a>
+        <a href="./faq/">Full FAQ (28 Questions)</a>
+        <a href="./contact/">Contact &amp; Enquiry Form</a>
+      </div>
+      <div class="mobile-drawer-actions">
+        <a href="https://calendly.com/kefpreneur/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Book a Free Discovery Call</a>
+        <a href="./contact/" class="btn btn-soft">Request a Consultation</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       TRUSTED BY — 12 AI & SAAS COMPANIES WITH REAL LOGOS & POST LINKS
+       ===================================================================== -->
+  <section class="trusted-section" id="trusted">
+    <div class="container">
+      <p class="trusted-label">Trusted by</p>
+      <h2 class="trusted-headline">AI &amp; SaaS products I’ve reviewed, tested &amp; partnered with</h2>
+
+      <div class="trusted-grid reveal">
+        <a href="https://medium.com/activated-thinker/hix-ai-slides-review-39eab70e6454" target="_blank" rel="noopener noreferrer" class="partner-card">
+          <div class="partner-left">
+            <span class="partner-logo-wrap"><img src="./assets/logos/hix-ai.png" alt="HIX AI logo" loading="lazy" /></span>
+            <span class="partner-name">HIX AI</span>
+          </div>
+          <span class="partner-action"><span>View post</span> ↗</span>
+        </a>
+
+        <a href="https://medium.com/activated-thinker/ai-pdf-workflow-test-updf-review-2f02e8dfab6d" target="_blank" rel="noopener noreferrer" class="partner-card">
+          <div class="partner-left">
+            <span class="partner-logo-wrap full-bleed"><img src="./assets/logos/updf.png" alt="UPDF logo" loading="lazy" /></span>
+            <span class="partner-name">UPDF</span>
+          </div>
+          <span class="partner-action"><span>View post</span> ↗</span>
+        </a>
+
+        <a href="https://marcellinusprevailer.com/meshy-vs-tripo-rodin-hunyuan-3d-generator-2077dd4d4533" target="_blank" rel="noopener noreferrer" class="partner-card">
+          <div class="partner-left">
+            <span class="partner-logo-wrap full-bleed"><img src="./assets/logos/meshy.png" alt="Meshy logo" loading="lazy" /></span>
+            <span class="partner-name">Meshy</span>
+          </div>
+          <span class="partner-action"><span>View post</span> ↗</span>
+        </a>
+
+        <a href="https://medium.com/how-to-profit-ai/tripo-h3-1-review-production-ready-3d-assets-8335bcdbf337?sk=e6456e98a253567ff9e31d6b6f8e5b40" target="_blank" rel="noopener noreferrer" class="partner-card">
+          <div class="partner-left">
+            <span class="partner-logo-wrap full-bleed"><img src="./assets/logos/tripo-ai.png" alt="Tripo AI logo" loading="lazy" /></span>
+            <span class="partner-name">Tripo AI</span>
+          </div>
+          <span class="partner-action"><span>View post</span> ↗</span>
+        </a>
+
+        <a href="https://medium.com/activated-thinker/pollo-ai-marketing-commerce-studio-review-793b954eb9a9?sk=c99b03cece67d86e8c240ff5d032e7c4" target="_blank" rel="noopener noreferrer" class="partner-card">
+          <div class="partner-left">
+            <span class="partner-logo-wrap"><img src="./assets/logos/pollo-ai.svg" alt="Pollo AI logo" loading="lazy" /></span>
+            <span class="partner-name">Pollo AI</span>
+          </div>
+          <span class="partner-action"><span>View post</span> ↗</span>
+        </a>
+
+        <a href="https://medium.com/how-to-profit-ai/affogato-ai-video-agent-review-bf3ce6e63e9f?sk=16da5a6604b7276400aa1276efe5676b" target="_blank" rel="noopener noreferrer" class="partner-card">
+          <div class="partner-left">
+            <span class="partner-logo-wrap full-bleed"><img src="./assets/logos/affogato-ai.png" alt="Affogato AI logo" loading="lazy" /></span>
+            <span class="partner-name">Affogato AI</span>
+          </div>
+          <span class="partner-action"><span>View post</span> ↗</span>
+        </a>
+
+        <a href="https://medium.com/how-to-profit-ai/llm-visibility-revenue-2026-9b7b82280408?sk=fc4348e899f51ede227fda836839b0c0" target="_blank" rel="noopener noreferrer" class="partner-card">
+          <div class="partner-left">
+            <span class="partner-logo-wrap"><img src="./assets/logos/wellows.png" alt="Wellows logo" loading="lazy" /></span>
+            <span class="partner-name">Wellows</span>
+          </div>
+          <span class="partner-action"><span>View post</span> ↗</span>
+        </a>
+
+        <a href="https://medium.com/how-to-profit-ai/genius-app-ideas-negative-reviews-ai-97c890f66469?sk=ebdbbc6310aa07f7e4a5399ee14242eb" target="_blank" rel="noopener noreferrer" class="partner-card">
+          <div class="partner-left">
+            <span class="partner-logo-wrap"><img src="./assets/logos/bigideasdb.png" alt="BigIdeasDB logo" loading="lazy" /></span>
+            <span class="partner-name">BigIdeasDB</span>
+          </div>
+          <span class="partner-action"><span>View post</span> ↗</span>
+        </a>
+
+        <a href="https://medium.com/how-to-profit-ai/ai-avatars-founders-scale-presence-a1f9a0d1d56f?sk=c6eb91d06bcff65642e643718ae7536f" target="_blank" rel="noopener noreferrer" class="partner-card">
+          <div class="partner-left">
+            <span class="partner-logo-wrap"><img src="./assets/logos/ai-studios.png" alt="AI Studios logo" loading="lazy" /></span>
+            <span class="partner-name">AI Studios</span>
+          </div>
+          <span class="partner-action"><span>View post</span> ↗</span>
+        </a>
+
+        <a href="https://medium.com/how-to-profit-ai/reccloud-review-ai-video-translator-subtitle-generator-144eeecaa45d" target="_blank" rel="noopener noreferrer" class="partner-card">
+          <div class="partner-left">
+            <span class="partner-logo-wrap"><img src="./assets/logos/reccloud.png" alt="RecCloud logo" loading="lazy" /></span>
+            <span class="partner-name">RecCloud</span>
+          </div>
+          <span class="partner-action"><span>View post</span> ↗</span>
+        </a>
+
+        <a href="https://medium.com/how-to-profit-ai/what-building-with-emergent-ai-feels-like-43fc778bccdf?sk=7f1892289ee4ed6fb4d0197bb18f571" target="_blank" rel="noopener noreferrer" class="partner-card">
+          <div class="partner-left">
+            <span class="partner-logo-wrap full-bleed"><img src="./assets/logos/emergent-ai.png" alt="Emergent AI logo" loading="lazy" /></span>
+            <span class="partner-name">Emergent AI</span>
+          </div>
+          <span class="partner-action"><span>View post</span> ↗</span>
+        </a>
+
+        <a href="https://learnaitoprofit.com/buildpad-digital-product-24-hours-fb5266f9d97e?sk=d682b9f51026b18aeff841652085e0b5" target="_blank" rel="noopener noreferrer" class="partner-card">
+          <div class="partner-left">
+            <span class="partner-logo-wrap"><img src="./assets/logos/buildpad.png" alt="Buildpad logo" loading="lazy" /></span>
+            <span class="partner-name">Buildpad</span>
+          </div>
+          <span class="partner-action"><span>View post</span> ↗</span>
+        </a>
+      </div>
+
+      <p class="trusted-note">
+        Note: This includes completed collaborations, beta testing, and partnership engagements at different stages.
+      </p>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       ABOUT KEF + LOOM INTRO VIDEO (Front Page Feature)
+       ===================================================================== -->
+  <section class="section section-ice" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="reveal">
+          <div class="about-profile-chip">
+            <img src="./assets/favicon.png" alt="Kef (Marcellinus)" class="about-avatar" />
+            <div class="about-profile-text">
+              <strong>Hi, I’m Kef.</strong>
+              <span>Technical Explainer · AI, Automation &amp; Workflows</span>
+            </div>
+          </div>
+
+          <h2 class="section-title">
+            Bridging complex systems and <span class="serif-accent">practical clarity.</span>
+          </h2>
+
+          <div class="about-copy">
+            <p>
+              Great technology only creates business value when people can actually run it and understand it. I sit at the intersection of <strong>business operations, AI automation, and technical communication</strong>—helping businesses eliminate manual bottlenecks while helping AI and SaaS teams make their products easier to understand, adopt, and use.
+            </p>
+            <p>
+              My published articles have generated <strong>200K+ views on Medium</strong>, translating AI tools, automation architectures, and technical workflows into clear, actionable breakdowns that real teams can apply immediately.
+            </p>
+            <p>
+              Beyond writing, I build real automation systems and software products—including <strong>MiJob</strong> and <strong>TaskVero</strong>—using AI-assisted development (vibecoding). My focus spans AI, SaaS, B2B technology, and the operational systems shaping modern work.
+            </p>
+          </div>
+
+          <div class="about-stats">
+            <div class="stat-tile">
+              <strong>200K+</strong>
+              <span>Medium article views</span>
+            </div>
+            <div class="stat-tile">
+              <strong>12+</strong>
+              <span>AI &amp; SaaS brands</span>
+            </div>
+            <div class="stat-tile">
+              <strong>2 Apps</strong>
+              <span>MiJob &amp; TaskVero in build</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Loom Intro Video Card -->
+        <div class="reveal">
+          <div class="loom-card">
+            <!-- Paste your real Loom share or embed URL into data-loom-url below when ready -->
+            <div class="loom-frame" data-loom-frame data-loom-url="">
+              <div class="loom-topbar">
+                <span class="loom-badge"><span class="loom-dot"></span> Loom Intro Video</span>
+                <span class="loom-badge">~90 sec walkthrough</span>
+              </div>
+
+              <div class="loom-center">
+                <button type="button" class="loom-play-btn" data-loom-play aria-label="Play Kef's Loom Intro Video">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" style="margin-left:3px;"><path d="M8 5v14l11-7z"/></svg>
+                </button>
+                <h3>Meet Kef — How I Automate &amp; Explain</h3>
+                <p>A quick look at how I design connected business workflows and product education for AI &amp; SaaS teams.</p>
+              </div>
+
+              <div class="loom-bottom">
+                <div class="loom-speaker">
+                  <img src="./assets/favicon.png" alt="Kef avatar" />
+                  <div>
+                    <strong>Kef (Marcellinus)</strong>
+                    <span>Founder, Kefpreneur</span>
+                  </div>
+                </div>
+                <a href="https://calendly.com/kefpreneur/" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-sm">
+                  Book Live Call
+                </a>
+              </div>
+            </div>
+
+            <div class="loom-caption">
+              <span>Prefer a live 1-on-1 walkthrough?</span>
+              <a href="https://calendly.com/kefpreneur/" target="_blank" rel="noopener noreferrer">Schedule Free Discovery Call →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       WORK WITH ME — SERVICES (4 Categories, 11 Services + Commercial Terms)
+       ===================================================================== -->
+  <section class="section section-white" id="services">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Work With Me · Services</span>
+        <h2 class="section-title">
+          Focused services built for <span class="serif-accent">operational leverage</span>
+        </h2>
+        <p class="section-subtitle">
+          Clear scopes, transparent starting rates, and practical deliverables across Business Automation, Technical Writing, Product Education, and User Education.
+        </p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="filter-tabs" role="tablist" aria-label="Service categories" data-filter-group="services">
+        <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-filter="all">All Services (11)</button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="business-automation">Business Automation (4)</button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="technical-writing">Technical Writing (3)</button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="product-education">Product Education (2)</button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="user-education">User Education (2)</button>
+      </div>
+
+      <!-- CATEGORY 1: Business Automation -->
+      <div class="services-category-group reveal" data-filter-target="services" data-category="business-automation">
+        <div class="category-banner">
+          <div>
+            <h3>Business Automation</h3>
+            <p>Eliminate manual handoffs, missed enquiries, and repetitive admin with reliable AI &amp; workflow systems.</p>
+          </div>
+          <span class="service-tag">4 Packages</span>
+        </div>
+
+        <div class="services-grid">
+          <!-- 1. LeadFlow Automation -->
+          <article class="service-card">
+            <div>
+              <div class="service-top">
+                <span class="service-tag">Business Automation</span>
+                <div class="service-price">
+                  <span>Starting at</span>
+                  <strong>$350</strong>
+                </div>
+              </div>
+              <h4>LeadFlow Automation</h4>
+              <p class="service-lead">Stop losing potential customers because of missed enquiries and inconsistent follow-ups. I build automated lead management systems that capture enquiries, organise customer information, send notifications, and remind your team to follow up.</p>
+              <div class="service-list-title">What’s included</div>
+              <ul class="check-list">
+                <li><span class="check-icon">✓</span><span>Lead capture setup.</span></li>
+                <li><span class="check-icon">✓</span><span>Airtable or CRM integration.</span></li>
+                <li><span class="check-icon">✓</span><span>Automatic notifications.</span></li>
+                <li><span class="check-icon">✓</span><span>Follow-up reminders.</span></li>
+                <li><span class="check-icon">✓</span><span>Basic workflow documentation.</span></li>
+              </ul>
+            </div>
+            <div class="service-meta">
+              <p class="service-ideal"><strong>Ideal for:</strong> Small businesses, service providers, agencies, and sales teams.</p>
+              <div class="service-cta-row">
+                <a href="./contact/?service=Business+Automation&amp;ref=LeadFlow+Automation" class="btn btn-primary btn-sm">Discuss Your Requirements →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Business Workflow Automation -->
+          <article class="service-card featured">
+            <div>
+              <div class="service-top">
+                <span class="service-tag">Most Popular</span>
+                <div class="service-price">
+                  <span>Starting at</span>
+                  <strong>$650</strong>
+                </div>
+              </div>
+              <h4>Business Workflow Automation</h4>
+              <p class="service-lead">Your business shouldn’t depend on repetitive manual tasks. I design and implement connected workflows that help your business automate administrative processes and move information between different applications.</p>
+              <div class="service-list-title">What’s included</div>
+              <ul class="check-list">
+                <li><span class="check-icon">✓</span><span>Business process mapping.</span></li>
+                <li><span class="check-icon">✓</span><span>Two or three connected workflows.</span></li>
+                <li><span class="check-icon">✓</span><span>Make or n8n implementation.</span></li>
+                <li><span class="check-icon">✓</span><span>API integrations where required.</span></li>
+                <li><span class="check-icon">✓</span><span>Testing and documentation.</span></li>
+              </ul>
+            </div>
+            <div class="service-meta">
+              <p class="service-ideal"><strong>Ideal for:</strong> Growing businesses, agencies, operations teams, and startups.</p>
+              <div class="service-cta-row">
+                <a href="./contact/?service=Business+Automation&amp;ref=Business+Workflow+Automation" class="btn btn-primary btn-sm">Identify What to Automate →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. AI Business Assistant -->
+          <article class="service-card">
+            <div>
+              <div class="service-top">
+                <span class="service-tag">AI &amp; Agents</span>
+                <div class="service-price">
+                  <span>Starting at</span>
+                  <strong>$1,050</strong>
+                </div>
+              </div>
+              <h4>AI Business Assistant</h4>
+              <p class="service-lead">Give your business an intelligent assistant that helps handle customer interactions and internal processes. I build AI-powered assistants that can retrieve relevant information, respond to questions, and trigger automated workflows.</p>
+              <div class="service-list-title">What’s included</div>
+              <ul class="check-list">
+                <li><span class="check-icon">✓</span><span>AI assistant or chatbot.</span></li>
+                <li><span class="check-icon">✓</span><span>Knowledge-base integration.</span></li>
+                <li><span class="check-icon">✓</span><span>Workflow automation.</span></li>
+                <li><span class="check-icon">✓</span><span>Human escalation.</span></li>
+                <li><span class="check-icon">✓</span><span>Testing and deployment.</span></li>
+              </ul>
+            </div>
+            <div class="service-meta">
+              <p class="service-ideal"><strong>Ideal for:</strong> Businesses looking to improve customer support, information access, and internal operations.</p>
+              <div class="service-cta-row">
+                <a href="./contact/?service=AI+Business+Assistant&amp;ref=AI+Business+Assistant" class="btn btn-primary btn-sm">Build Your AI Assistant →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Automation Maintenance -->
+          <article class="service-card">
+            <div>
+              <div class="service-top">
+                <span class="service-tag">Ongoing Retainer</span>
+                <div class="service-price">
+                  <span>Starting at</span>
+                  <strong>$200<small style="font-size:13px; font-weight:600;">/mo</small></strong>
+                </div>
+              </div>
+              <h4>Automation Maintenance</h4>
+              <p class="service-lead">Automation doesn’t end at deployment. Your systems need ongoing attention to remain reliable. I provide maintenance and support to keep your business workflows running smoothly.</p>
+              <div class="service-list-title">What’s included</div>
+              <ul class="check-list">
+                <li><span class="check-icon">✓</span><span>Workflow monitoring.</span></li>
+                <li><span class="check-icon">✓</span><span>Troubleshooting.</span></li>
+                <li><span class="check-icon">✓</span><span>Minor improvements.</span></li>
+                <li><span class="check-icon">✓</span><span>Integration maintenance.</span></li>
+                <li><span class="check-icon">✓</span><span>Monthly performance report.</span></li>
+              </ul>
+            </div>
+            <div class="service-meta">
+              <p class="service-ideal"><strong>Ideal for:</strong> Businesses already using automated workflows that need ongoing technical support.</p>
+              <div class="service-cta-row">
+                <a href="./contact/?service=Business+Automation&amp;ref=Automation+Maintenance" class="btn btn-primary btn-sm">Keep Systems Reliable →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- CATEGORY 2: Technical Writing -->
+      <div class="services-category-group reveal" data-filter-target="services" data-category="technical-writing">
+        <div class="category-banner">
+          <div>
+            <h3>Technical Writing</h3>
+            <p>Structured, developer-grade documentation and knowledge architectures that reduce support friction.</p>
+          </div>
+          <span class="service-tag">3 Packages</span>
+        </div>
+
+        <div class="services-grid cols-3">
+          <!-- 5. Technical Documentation -->
+          <article class="service-card">
+            <div>
+              <div class="service-top">
+                <span class="service-tag">Technical Writing</span>
+                <div class="service-price">
+                  <span>Starting at</span>
+                  <strong>$500</strong>
+                </div>
+              </div>
+              <h4>Technical Documentation</h4>
+              <p class="service-lead">Make your software easier to understand and use with clear, structured technical documentation.</p>
+              <div class="service-list-title">What’s included</div>
+              <ul class="check-list">
+                <li><span class="check-icon">✓</span><span>Technical overviews.</span></li>
+                <li><span class="check-icon">✓</span><span>Feature documentation.</span></li>
+                <li><span class="check-icon">✓</span><span>Setup documentation.</span></li>
+                <li><span class="check-icon">✓</span><span>Troubleshooting documentation.</span></li>
+              </ul>
+            </div>
+            <div class="service-meta">
+              <span class="service-delivery">⏱ Delivery: Approx. 3–5 working days</span>
+              <p class="service-ideal"><strong>Ideal for:</strong> AI startups, SaaS companies, and software development teams.</p>
+              <div class="service-cta-row">
+                <a href="./contact/?service=Technical+Documentation&amp;ref=Technical+Documentation" class="btn btn-primary btn-sm">Request Consultation →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. API Documentation -->
+          <article class="service-card featured">
+            <div>
+              <div class="service-top">
+                <span class="service-tag">Developer Docs</span>
+                <div class="service-price">
+                  <span>Starting at</span>
+                  <strong>$750</strong>
+                </div>
+              </div>
+              <h4>API Documentation</h4>
+              <p class="service-lead">Help developers understand, integrate, and use your APIs without unnecessary confusion.</p>
+              <div class="service-list-title">What’s included</div>
+              <ul class="check-list">
+                <li><span class="check-icon">✓</span><span>API references.</span></li>
+                <li><span class="check-icon">✓</span><span>Authentication guides.</span></li>
+                <li><span class="check-icon">✓</span><span>Endpoint descriptions.</span></li>
+                <li><span class="check-icon">✓</span><span>Request and response examples.</span></li>
+                <li><span class="check-icon">✓</span><span>Integration guides.</span></li>
+              </ul>
+            </div>
+            <div class="service-meta">
+              <span class="service-delivery">⏱ Delivery: Scope-dependent</span>
+              <p class="service-ideal"><strong>Ideal for:</strong> Developer-tool companies, API providers, and SaaS platforms.</p>
+              <div class="service-cta-row">
+                <a href="./contact/?service=API+Documentation&amp;ref=API+Documentation" class="btn btn-primary btn-sm">Request Quote →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. Knowledge Base Development -->
+          <article class="service-card">
+            <div>
+              <div class="service-top">
+                <span class="service-tag">Self-Serve Docs</span>
+                <div class="service-price">
+                  <span>Starting at</span>
+                  <strong>$500</strong>
+                </div>
+              </div>
+              <h4>Knowledge Base Development</h4>
+              <p class="service-lead">Organise your product knowledge into accessible resources that help customers find answers and solve problems independently.</p>
+              <div class="service-list-title">What’s included</div>
+              <ul class="check-list">
+                <li><span class="check-icon">✓</span><span>Help centre articles.</span></li>
+                <li><span class="check-icon">✓</span><span>FAQs.</span></li>
+                <li><span class="check-icon">✓</span><span>Troubleshooting resources.</span></li>
+                <li><span class="check-icon">✓</span><span>Information architecture.</span></li>
+                <li><span class="check-icon">✓</span><span>Documentation organisation.</span></li>
+              </ul>
+            </div>
+            <div class="service-meta">
+              <span class="service-delivery">⏱ Delivery: Approx. 3–5 working days</span>
+              <p class="service-ideal"><strong>Ideal for:</strong> SaaS companies, customer success teams, and growing technology businesses.</p>
+              <div class="service-cta-row">
+                <a href="./contact/?service=Technical+Documentation&amp;ref=Knowledge+Base+Development" class="btn btn-primary btn-sm">Request Consultation →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- CATEGORY 3: Product Education -->
+      <div class="services-category-group reveal" data-filter-target="services" data-category="product-education">
+        <div class="category-banner">
+          <div>
+            <h3>Product Education</h3>
+            <p>Content and product narratives that turn technical features into unmistakable customer value.</p>
+          </div>
+          <span class="service-tag">2 Packages</span>
+        </div>
+
+        <div class="services-grid">
+          <!-- 6. Product-Led Content -->
+          <article class="service-card">
+            <div>
+              <div class="service-top">
+                <span class="service-tag">Product Education</span>
+                <div class="service-price">
+                  <span>Starting at</span>
+                  <strong>$250</strong>
+                </div>
+              </div>
+              <h4>Product-Led Content</h4>
+              <p class="service-lead">Turn your product features into educational content that attracts readers and demonstrates real product value.</p>
+              <div class="service-list-title">What’s included</div>
+              <ul class="check-list">
+                <li><span class="check-icon">✓</span><span>SEO product articles.</span></li>
+                <li><span class="check-icon">✓</span><span>Feature-focused articles.</span></li>
+                <li><span class="check-icon">✓</span><span>Use-case content.</span></li>
+                <li><span class="check-icon">✓</span><span>Product comparisons.</span></li>
+              </ul>
+            </div>
+            <div class="service-meta">
+              <span class="service-delivery">⏱ Delivery: Approx. 3–5 working days</span>
+              <p class="service-ideal"><strong>Ideal for:</strong> AI tools, SaaS brands, and technology companies looking to increase awareness and product adoption.</p>
+              <div class="service-cta-row">
+                <a href="./contact/?service=Other&amp;ref=Product-Led+Content" class="btn btn-primary btn-sm">Request Consultation →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10. Product Storytelling -->
+          <article class="service-card">
+            <div>
+              <div class="service-top">
+                <span class="service-tag">Messaging &amp; Narrative</span>
+                <div class="service-price">
+                  <span>Starting at</span>
+                  <strong>$300</strong>
+                </div>
+              </div>
+              <h4>Product Storytelling</h4>
+              <p class="service-lead">Your product may be powerful, but can your customers understand why it matters? I translate technical capabilities into compelling stories that communicate product value and connect features to real business needs.</p>
+              <div class="service-list-title">What’s included</div>
+              <ul class="check-list">
+                <li><span class="check-icon">✓</span><span>Product narratives.</span></li>
+                <li><span class="check-icon">✓</span><span>Feature launch stories.</span></li>
+                <li><span class="check-icon">✓</span><span>Use-case storytelling.</span></li>
+                <li><span class="check-icon">✓</span><span>Customer success stories.</span></li>
+                <li><span class="check-icon">✓</span><span>Website product messaging.</span></li>
+              </ul>
+            </div>
+            <div class="service-meta">
+              <span class="service-delivery">⏱ Delivery: Approx. 3–5 working days</span>
+              <p class="service-ideal"><strong>Ideal for:</strong> AI startups, SaaS founders, and technology brands.</p>
+              <div class="service-cta-row">
+                <a href="./contact/?service=Other&amp;ref=Product+Storytelling" class="btn btn-primary btn-sm">Request Consultation →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- CATEGORY 4: User Education -->
+      <div class="services-category-group reveal" data-filter-target="services" data-category="user-education">
+        <div class="category-banner">
+          <div>
+            <h3>User Education</h3>
+            <p>Hands-on guides and visual tutorials that help users activate quickly and succeed on their own.</p>
+          </div>
+          <span class="service-tag">2 Packages</span>
+        </div>
+
+        <div class="services-grid">
+          <!-- 9. Workflow Guides -->
+          <article class="service-card">
+            <div>
+              <div class="service-top">
+                <span class="service-tag">User Education</span>
+                <div class="service-price">
+                  <span>Starting at</span>
+                  <strong>$200</strong>
+                </div>
+              </div>
+              <h4>Workflow Guides</h4>
+              <p class="service-lead">Show your customers and team exactly how to complete tasks using your software. I create practical guides that simplify complicated processes into easy-to-follow instructions.</p>
+              <div class="service-list-title">What’s included</div>
+              <ul class="check-list">
+                <li><span class="check-icon">✓</span><span>Step-by-step instructions.</span></li>
+                <li><span class="check-icon">✓</span><span>Automation walkthroughs.</span></li>
+                <li><span class="check-icon">✓</span><span>Process documentation.</span></li>
+                <li><span class="check-icon">✓</span><span>Screenshots and annotations.</span></li>
+              </ul>
+            </div>
+            <div class="service-meta">
+              <span class="service-delivery">⏱ Delivery: Approx. 3–5 working days</span>
+              <p class="service-ideal"><strong>Ideal for:</strong> SaaS products, automation platforms, and internal business teams.</p>
+              <div class="service-cta-row">
+                <a href="./contact/?service=Product+Tutorials&amp;ref=Workflow+Guides" class="btn btn-primary btn-sm">Request Consultation →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11. Product Tutorials -->
+          <article class="service-card">
+            <div>
+              <div class="service-top">
+                <span class="service-tag">Tutorials</span>
+                <div class="service-price">
+                  <span>Starting at</span>
+                  <strong>$250</strong>
+                </div>
+              </div>
+              <h4>Product Tutorials</h4>
+              <p class="service-lead">Help users get more value from your product through practical, easy-to-follow demonstrations.</p>
+              <div class="service-list-title">What’s included</div>
+              <ul class="check-list">
+                <li><span class="check-icon">✓</span><span>Written tutorials.</span></li>
+                <li><span class="check-icon">✓</span><span>Feature walkthroughs.</span></li>
+                <li><span class="check-icon">✓</span><span>Implementation guides.</span></li>
+                <li><span class="check-icon">✓</span><span>Screenshots and visual explanations.</span></li>
+              </ul>
+            </div>
+            <div class="service-meta">
+              <span class="service-delivery">⏱ Delivery: Approx. 3–5 working days</span>
+              <p class="service-ideal"><strong>Ideal for:</strong> AI tools, SaaS platforms, and software companies looking to improve user education and adoption.</p>
+              <div class="service-cta-row">
+                <a href="./contact/?service=Product+Tutorials&amp;ref=Product+Tutorials" class="btn btn-primary btn-sm">Request Consultation →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Commercial Terms, Pricing Rules & Refund Policy -->
+      <div class="terms-box reveal" id="pricing-terms">
+        <div style="display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:16px;">
+          <div>
+            <span class="eyebrow" style="margin-bottom:10px;">Commercial Terms &amp; Transparency</span>
+            <h3 style="font-size:24px; font-weight:800;">Important Pricing Rules &amp; Policies</h3>
+          </div>
+          <a href="./contact/" class="btn btn-soft btn-sm">Need a Custom Scope? Let’s Talk →</a>
+        </div>
+
+        <div class="terms-grid">
+          <div>
+            <ol class="rules-list">
+              <li><span class="rule-num">01</span><span><strong>50% upfront, 50% upon completion</strong> before final handover (smaller engagements may require full payment upfront).</span></li>
+              <li><span class="rule-num">02</span><span><strong>Two revision rounds included</strong> within the agreed scope unless otherwise agreed in writing.</span></li>
+              <li><span class="rule-num">03</span><span><strong>Rush projects attract a 25–50% surcharge</strong> depending on turnaround urgency and scheduling impact.</span></li>
+              <li><span class="rule-num">04</span><span><strong>Technical research, product testing, and documentation audits</strong> are included only within the agreed project scope.</span></li>
+              <li><span class="rule-num">05</span><span><strong>Additional deliverables</strong> or newly requested features outside the signed scope are quoted and charged separately.</span></li>
+              <li><span class="rule-num">06</span><span><strong>API documentation requiring substantial engineering collaboration</strong> is quoted after reviewing the API specification and source material.</span></li>
+            </ol>
+          </div>
+
+          <div class="policy-stack">
+            <div class="policy-card">
+              <h4>Pricing &amp; Third-Party Costs</h4>
+              <p><strong>Software subscriptions and API consumption are normally paid separately by the client</strong> (e.g., Make, n8n hosting, OpenAI/Claude usage, Airtable, or CRM plans).</p>
+              <p>Listed starting rates may vary based on complexity, integrations, usage costs, client size, support obligations, and measurable business value. Final quotes are confirmed before work begins.</p>
+            </div>
+
+            <div class="policy-card">
+              <h4>Refund Policy</h4>
+              <p>Because every engagement involves dedicated discovery, custom engineering, or bespoke technical writing, <strong>upfront deposits are non-refundable once project work has commenced</strong>. If a project is cancelled prior to kickoff, deposits are refundable minus any third-party payment processing fees.</p>
+              <p>If an active project is paused or terminated early by the client, completed milestones and documented hours to date remain billable, and all paid work completed up to that stage is delivered cleanly. Every project includes agreed scope sign-off and two revision rounds to guarantee alignment before final delivery.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       HOW I WORK (Placed Immediately After Services & Before Case Studies)
+       ===================================================================== -->
+  <section class="section section-ice" id="how-i-work">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">How I Work</span>
+        <h2 class="section-title">From problem to <span class="serif-accent">practical solution.</span></h2>
+        <p class="section-subtitle">
+          A disciplined five-stage engagement process designed to eliminate guesswork, protect quality, and ship systems your team can actually use.
+        </p>
+      </div>
+
+      <div class="process-grid reveal">
+        <article class="process-card">
+          <div>
+            <div class="process-num">01</div>
+            <h3>Understand</h3>
+            <p>I start by understanding your business, existing processes, product, users, and the challenges you’re trying to solve.</p>
+          </div>
+          <div class="process-tags">Discovery · Research · Problem identification</div>
+        </article>
+
+        <article class="process-card">
+          <div>
+            <div class="process-num">02</div>
+            <h3>Strategize</h3>
+            <p>I identify the friction points, evaluate possible solutions, and define a practical approach based on your requirements.</p>
+          </div>
+          <div class="process-tags">Process mapping · Info architecture · Planning</div>
+        </article>
+
+        <article class="process-card">
+          <div>
+            <div class="process-num">03</div>
+            <h3>Build</h3>
+            <p>I implement the automation, develop the documentation, or create the educational resources needed to solve the identified problem.</p>
+          </div>
+          <div class="process-tags">Implementation · Integration · Content dev</div>
+        </article>
+
+        <article class="process-card">
+          <div>
+            <div class="process-num">04</div>
+            <h3>Test &amp; Refine</h3>
+            <p>I test the solution, verify its functionality, review its clarity, and make agreed adjustments before delivery.</p>
+          </div>
+          <div class="process-tags">Quality assurance · Validation · Revisions</div>
+        </article>
+
+        <article class="process-card">
+          <div>
+            <div class="process-num">05</div>
+            <h3>Deliver &amp; Support</h3>
+            <p>I hand over the completed solution with the necessary documentation and guidance, with ongoing support available where required.</p>
+          </div>
+          <div class="process-tags">Deployment · Handover · Ongoing support</div>
+        </article>
+      </div>
+
+      <!-- Highlighted Dual Process Tracks -->
+      <div class="tracks-grid reveal">
+        <div class="track-highlight">
+          <span class="track-label">For Business Automation</span>
+          <div class="track-flow">
+            <span class="track-step">Understand the existing process</span>
+            <span class="track-arrow">→</span>
+            <span class="track-step">Identify inefficiencies</span>
+            <span class="track-arrow">→</span>
+            <span class="track-step">Design the workflow</span>
+            <span class="track-arrow">→</span>
+            <span class="track-step">Build and integrate</span>
+            <span class="track-arrow">→</span>
+            <span class="track-step">Test and deploy</span>
+          </div>
+        </div>
+
+        <div class="track-highlight ice">
+          <span class="track-label">For Product Education</span>
+          <div class="track-flow">
+            <span class="track-step">Understand the product</span>
+            <span class="track-arrow">→</span>
+            <span class="track-step">Research user needs</span>
+            <span class="track-arrow">→</span>
+            <span class="track-step">Structure information</span>
+            <span class="track-arrow">→</span>
+            <span class="track-step">Develop educational resources</span>
+            <span class="track-arrow">→</span>
+            <span class="track-step">Review and deliver</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       CASE STUDIES (Independent Projects — 8-Part Consulting Engagement View)
+       ===================================================================== -->
+  <section class="section section-white" id="case-studies">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Case Studies · Independent Projects</span>
+        <h2 class="section-title">
+          Structured like real <span class="serif-accent">consulting engagements</span>
+        </h2>
+        <p class="section-subtitle">
+          Every demonstration project below is transparently labeled as an Independent Project and documented across 8 consulting sections—from challenge and investigation to architecture, deliverables, and key lessons.
+        </p>
+      </div>
+
+      <div class="filter-tabs" role="tablist" aria-label="Case study categories" data-filter-group="cases">
+        <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-filter="all">All Projects (8)</button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="business-automation">Business Automation (3)</button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="technical-writing">Technical Writing (3)</button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="product-education">Product &amp; User Education (2)</button>
+      </div>
+
+      <!-- Populated dynamically from js/case-studies-data.js -->
+      <div class="case-grid" data-case-grid data-contact-path="./contact/" data-mode="cards"></div>
+
+      <div style="text-align:center; margin-top:36px;">
+        <a href="./case-studies/" class="btn btn-outline">Open Dedicated Case Studies Library →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       ONGOING PROJECTS (MiJob & TaskVero) + TECH STACK
+       ===================================================================== -->
+  <section class="section section-ice" id="projects">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Building in Public</span>
+        <h2 class="section-title">Ongoing Projects &amp; <span class="serif-accent">Tech Stack</span></h2>
+        <p class="section-subtitle">
+          Hands-on AI-assisted software builds (vibecoding) alongside the core tools I rely on for Business Workflows and Product Education.
+        </p>
+      </div>
+
+      <!-- Ongoing Projects -->
+      <div class="projects-grid reveal" style="margin-bottom: 44px;">
+        <article class="project-card">
+          <div>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px;">
+              <span class="status-pill"><span class="status-pulse"></span> In Progress · Vibecoded App</span>
+              <span style="font-family:var(--font-mono); font-size:12px; color:var(--ink-500);">GitHub</span>
+            </div>
+            <h3 style="font-size:24px; font-weight:800; margin-bottom:10px;">MiJob</h3>
+            <p style="font-size:15px; color:var(--ink-600);">
+              An ongoing AI-assisted product build designed to streamline job discovery, career workflow organization, and practical execution—actively developed in public on GitHub.
+            </p>
+          </div>
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; padding-top:16px; border-top:1px solid var(--border-subtle);">
+            <span style="font-size:13px; color:var(--ink-500);">AI-Assisted Development</span>
+            <a href="https://github.com/kefpreneur" target="_blank" rel="noopener noreferrer" class="btn btn-soft btn-sm">
+              Follow on GitHub ↗
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px;">
+              <span class="status-pill"><span class="status-pulse"></span> Active Repository · Vibecoded App</span>
+              <span style="font-family:var(--font-mono); font-size:12px; color:var(--ink-500);">kefpreneur/taskvero</span>
+            </div>
+            <h3 style="font-size:24px; font-weight:800; margin-bottom:10px;">TaskVero</h3>
+            <p style="font-size:15px; color:var(--ink-600);">
+              A practical task and workflow productivity application built using AI-assisted development, focused on clarity, frictionless daily execution, and structured task tracking.
+            </p>
+          </div>
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; padding-top:16px; border-top:1px solid var(--border-subtle);">
+            <span style="font-size:13px; color:var(--ink-500);">Open Repo · Active Build</span>
+            <a href="https://github.com/kefpreneur/taskvero" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              View TaskVero Repo ↗
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Tech Stack -->
+      <div class="stack-grid reveal" id="tech-stack">
+        <div class="stack-card">
+          <span class="service-tag" style="margin-bottom:12px;">Stack 01</span>
+          <h3>For Product Education</h3>
+          <p>Documentation portals, developer API specs, visual walkthroughs, and collaborative authoring.</p>
+          <div class="stack-pills">
+            <span class="stack-pill"><span class="stack-dot"></span>Notion</span>
+            <span class="stack-pill"><span class="stack-dot"></span>Git &amp; GitHub</span>
+            <span class="stack-pill"><span class="stack-dot"></span>Postman</span>
+            <span class="stack-pill"><span class="stack-dot"></span>Mintlify</span>
+            <span class="stack-pill"><span class="stack-dot"></span>Figma</span>
+            <span class="stack-pill"><span class="stack-dot"></span>Loom</span>
+            <span class="stack-pill"><span class="stack-dot"></span>Scribe</span>
+            <span class="stack-pill"><span class="stack-dot"></span>Markdown</span>
+            <span class="stack-pill"><span class="stack-dot"></span>OpenAPI</span>
+          </div>
+        </div>
+
+        <div class="stack-card">
+          <span class="service-tag" style="margin-bottom:12px;">Stack 02</span>
+          <h3>For Business Workflows</h3>
+          <p>Workflow orchestration, LLM integration, structured databases, CRMs, and scalable deployment.</p>
+          <div class="stack-pills">
+            <span class="stack-pill"><span class="stack-dot"></span>Make</span>
+            <span class="stack-pill"><span class="stack-dot"></span>n8n</span>
+            <span class="stack-pill"><span class="stack-dot"></span>OpenAI</span>
+            <span class="stack-pill"><span class="stack-dot"></span>Claude</span>
+            <span class="stack-pill"><span class="stack-dot"></span>Airtable</span>
+            <span class="stack-pill"><span class="stack-dot"></span>HubSpot</span>
+            <span class="stack-pill"><span class="stack-dot"></span>Postman</span>
+            <span class="stack-pill"><span class="stack-dot"></span>Supabase</span>
+            <span class="stack-pill"><span class="stack-dot"></span>Botpress</span>
+            <span class="stack-pill"><span class="stack-dot"></span>Vercel</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       TESTIMONIALS (All 7 Real Endorsements)
+       ===================================================================== -->
+  <section class="section section-white" id="testimonials">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Kind Words</span>
+        <h2 class="section-title">What founders &amp; readers <span class="serif-accent">say</span></h2>
+        <p class="section-subtitle">
+          Real feedback from SaaS founders, creators, and professionals who trust my technical explanations and practical breakdowns.
+        </p>
+      </div>
+
+      <div class="testimonials-grid reveal">
+        <article class="testimonial-card featured">
+          <div>
+            <div class="quote-mark">“</div>
+            <p class="testimonial-text">
+              Hi Marcellinus, Great, let’s move ahead with the article! Looking at your recent articles on your Medium profile they all seem to have good engagement, so I think I’m going to trust you on this one to come up with a topic you think would work. You seem to be on a roll.
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <span class="author-initials">FH</span>
+            <div class="author-meta">
+              <strong>Felix Heikka</strong>
+              <span>Founder, Buildpad</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div>
+            <div class="quote-mark">“</div>
+            <p class="testimonial-text">
+              Hi, I have created and published my first product on Gumroad. Thanks.
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <span class="author-initials">AV</span>
+            <div class="author-meta">
+              <strong>Arun vk</strong>
+              <span>Creator &amp; Reader</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div>
+            <div class="quote-mark">“</div>
+            <p class="testimonial-text">
+              Marcellinus, I enjoy your writing and appreciate your willingness to review my eBook outline.
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <span class="author-initials">TL</span>
+            <div class="author-meta">
+              <strong>Thomas Ledbetter</strong>
+              <span>Author &amp; Reader</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div>
+            <div class="quote-mark">“</div>
+            <p class="testimonial-text">
+              My goodness, I have been sitting on a project for months. Just finish it already, I keep telling myself. Congrats to you!
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <span class="author-initials">MR</span>
+            <div class="author-meta">
+              <strong>Michelle Rice</strong>
+              <span>Writer, Medium</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div>
+            <div class="quote-mark">“</div>
+            <p class="testimonial-text">
+              Thank you for this inspiration. I decided today was a good day for me to do this, and I am currently creating.
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <span class="author-initials">AP</span>
+            <div class="author-meta">
+              <strong>Amilee Palmer</strong>
+              <span>Writer, Medium</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div>
+            <div class="quote-mark">“</div>
+            <p class="testimonial-text">
+              I’m working on a similar project. I think you’ve given me a clear direction. I’ll work it out and give you feedback. Thanks.
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <span class="author-initials">FO</span>
+            <div class="author-meta">
+              <strong>Francis Owusu-Banahene, T/Dr</strong>
+              <span>Project Builder</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div>
+            <div class="quote-mark">“</div>
+            <p class="testimonial-text">
+              Great, easy-to-follow idea and instructions!!!
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <span class="author-initials">CC</span>
+            <div class="author-meta">
+              <strong>Charles Clinch</strong>
+              <span>Reader</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       HOMEPAGE FAQ (Top 10 High-Value Questions — Expandable Accordions)
+       ===================================================================== -->
+  <section class="section section-ice" id="faq">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Frequently Asked Questions</span>
+        <h2 class="section-title">Clear answers before <span class="serif-accent">we start</span></h2>
+        <p class="section-subtitle">
+          The 10 most important questions clients ask before hiring me. Looking for more detail? Explore the complete 28-question FAQ directory.
+        </p>
+      </div>
+
+      <div class="faq-list reveal" data-accordion>
+        <!-- 1. What you do -->
+        <div class="faq-item open">
+          <button type="button" class="faq-trigger" aria-expanded="true">
+            <span>What does Kefpreneur do?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-panel"><div class="faq-panel-inner"><div class="faq-answer">
+            Kefpreneur helps businesses automate repetitive operations using AI and workflow automation. I also help AI, SaaS, developer-tool, and automation companies make their products easier to understand, navigate, and use through technical documentation and product education.
+          </div></div></div>
+        </div>
+
+        <!-- 2. Who you help -->
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>Who do you work with?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-panel"><div class="faq-panel-inner"><div class="faq-answer">
+            I work with small and growing businesses, startups, SaaS companies, AI companies, software developers, and technology teams looking to improve their operations or product experience.
+          </div></div></div>
+        </div>
+
+        <!-- 3. What problems you solve -->
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>What types of business processes can you automate?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-panel"><div class="faq-panel-inner"><div class="faq-answer">
+            I can help automate lead capture, customer onboarding, notifications, follow-ups, administrative processes, information management, reporting, and other repetitive business activities.
+          </div></div></div>
+        </div>
+
+        <!-- 4. How much you charge -->
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>How much do your services cost?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-panel"><div class="faq-panel-inner"><div class="faq-answer">
+            <p>Pricing depends on the scope, complexity, and requirements of each project. My starting prices include:</p>
+            <ul>
+              <li><strong>LeadFlow Automation:</strong> $350 &nbsp;·&nbsp; <strong>Business Workflow Automation:</strong> $650</li>
+              <li><strong>AI Business Assistant:</strong> $1,050 &nbsp;·&nbsp; <strong>Automation Maintenance:</strong> $200/month</li>
+              <li><strong>Technical Documentation:</strong> $500 &nbsp;·&nbsp; <strong>API Documentation:</strong> $750 &nbsp;·&nbsp; <strong>Knowledge Base:</strong> $500</li>
+              <li><strong>Product-Led Content:</strong> $250 &nbsp;·&nbsp; <strong>Product Storytelling:</strong> $300 &nbsp;·&nbsp; <strong>Workflow Guides:</strong> $200 &nbsp;·&nbsp; <strong>Product Tutorials:</strong> $250</li>
+            </ul>
+            <p>Final quotations are provided after understanding your requirements.</p>
+          </div></div></div>
+        </div>
+
+        <!-- 5. How long projects take -->
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>How long does a project take?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-panel"><div class="faq-panel-inner"><div class="faq-answer">
+            <p>Typical delivery estimates are:</p>
+            <ul>
+              <li><strong>LeadFlow Automation:</strong> 3–5 working days.</li>
+              <li><strong>Business Workflow Automation:</strong> 5–10 working days.</li>
+              <li><strong>AI Business Assistant:</strong> 1–3 weeks.</li>
+              <li><strong>Product Education projects:</strong> typically 3–5 working days for appropriately scoped assignments.</li>
+            </ul>
+            <p>More complex projects may require additional time. Your timeline will be confirmed before work begins.</p>
+          </div></div></div>
+        </div>
+
+        <!-- 6. How you work / technical knowledge -->
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>Do I need technical knowledge to work with you?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-panel"><div class="faq-panel-inner"><div class="faq-answer">
+            No. You don’t need to understand APIs, automation architecture, or programming. I’ll explain the proposed solution in practical terms and guide you through what you need to know—and I can also collaborate directly with your internal developers, product managers, or operations team.
+          </div></div></div>
+        </div>
+
+        <!-- 7. International clients -->
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>Do you work with international clients?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-panel"><div class="faq-panel-inner"><div class="faq-answer">
+            Yes. I work with clients locally and internationally. Projects can be managed remotely through email, WhatsApp, video calls, and collaborative workspaces.
+          </div></div></div>
+        </div>
+
+        <!-- 8. What happens after deployment -->
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>Will you maintain the automation after deployment?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-panel"><div class="faq-panel-inner"><div class="faq-answer">
+            Yes. I offer monthly automation maintenance starting at $200/month covering workflow monitoring, troubleshooting, minor improvements, integration maintenance, and a monthly performance report. This is available through a separate maintenance arrangement.
+          </div></div></div>
+        </div>
+
+        <!-- 9. How revisions work -->
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>What happens if I need revisions?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-panel"><div class="faq-panel-inner"><div class="faq-answer">
+            Projects include two revision rounds (reasonable revisions within the agreed scope). Significant changes, additional deliverables, or new requirements outside the original agreement may attract additional charges.
+          </div></div></div>
+        </div>
+
+        <!-- 10. How to get started -->
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>How do I get started?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-panel"><div class="faq-panel-inner"><div class="faq-answer">
+            Send me a message through the <a href="./contact/" style="text-decoration:underline; font-weight:700; color:var(--ink-900);">contact form</a>, DM me on <a href="https://www.linkedin.com/in/kefpreneur/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline; font-weight:700; color:var(--ink-900);">LinkedIn</a>, or <a href="https://calendly.com/kefpreneur/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline; font-weight:700; color:var(--ink-900);">book a Free Discovery Call</a>. Tell me about your business, what you’re trying to achieve, and the challenge you’re experiencing—we’ll determine the best next step together.
+          </div></div></div>
+        </div>
+      </div>
+
+      <div style="text-align:center; margin-top:32px;">
+        <a href="./faq/" class="btn btn-outline">View All 28 FAQs by Category →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       FINAL CONVERSION CTA BANNER
+       ===================================================================== -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <span class="eyebrow">Ready When You Are</span>
+        <h2>Let’s simplify your workflows or clarify your product.</h2>
+        <p>
+          Book a Free Discovery Call—an introductory conversation to discuss your business, workflow, or product challenges, identify useful next steps, and explore whether there’s a good fit.
+        </p>
+        <div class="cta-banner-actions">
+          <a href="https://calendly.com/kefpreneur/" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-lg">
+            Book a Free Discovery Call
+          </a>
+          <a href="./contact/" class="btn btn-outline-light btn-lg">
+            Request a Consultation
+          </a>
+          <a href="https://www.linkedin.com/in/kefpreneur/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-lg">
+            DM on LinkedIn ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="./" class="brand-mark">
+            <span class="brand-mark-badge"><img src="./assets/favicon.png" alt="Kef" /></span>
+            <span>
+              Kefpreneur
+              <span class="brand-sub">Technical Explainer · AI · Automation · Workflows</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            Helping businesses automate operations and helping tech companies make complex products easier to understand, adopt, and use.
+          </p>
+          <div class="social-row">
+            <a href="https://www.linkedin.com/in/kefpreneur/" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn</a>
+            <a href="https://marcellinusprevailer.com/" target="_blank" rel="noopener noreferrer" class="social-pill">Blog</a>
+            <a href="https://github.com/kefpreneur" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub</a>
+            <a href="https://www.youtube.com/@kefpreneur" target="_blank" rel="noopener noreferrer" class="social-pill">YouTube</a>
+            <a href="https://www.instagram.com/kefpreneur/" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram</a>
+            <a href="https://x.com/kefpreneur" target="_blank" rel="noopener noreferrer" class="social-pill">X</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="./">Home</a></li>
+            <li><a href="#about">About &amp; Intro</a></li>
+            <li><a href="#services">Services &amp; Pricing</a></li>
+            <li><a href="#how-i-work">How I Work</a></li>
+            <li><a href="./case-studies/">Case Studies</a></li>
+            <li><a href="./faq/">Full FAQ (28)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services" data-service-jump="business-automation">Business Automation</a></li>
+            <li><a href="#services" data-service-jump="technical-writing">Technical Writing</a></li>
+            <li><a href="#services" data-service-jump="product-education">Product Education</a></li>
+            <li><a href="#services" data-service-jump="user-education">User Education</a></li>
+            <li><a href="#pricing-terms">Pricing &amp; Refund Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Direct Contact</h4>
+          <ul class="footer-links">
+            <li><a href="https://calendly.com/kefpreneur/" target="_blank" rel="noopener noreferrer">Free Discovery Call ↗</a></li>
+            <li><a href="./contact/">Request a Consultation</a></li>
+            <li><a href="mailto:kefpreneur@gmail.com">kefpreneur@gmail.com</a></li>
+            <li style="font-size:13.5px; color:var(--ink-500); line-height:1.5;">6B Ogidi Street, Abakaliki, Nigeria.</li>
+            <li><a href="./privacy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Kefpreneur. All rights reserved.</span>
+        <div style="display:flex; gap:18px; flex-wrap:wrap;">
+          <a href="./privacy/">Privacy Policy</a>
+          <a href="./contact/">Contact</a>
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       CASE STUDY CONSULTING DOSSIER MODAL
+       ===================================================================== -->
+  <div class="modal-backdrop" data-case-modal role="dialog" aria-modal="true" aria-label="Case Study Consulting Report">
+    <div class="modal-sheet">
+      <div class="modal-sticky-head">
+        <div data-modal-title></div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close case study">✕</button>
+      </div>
+      <div class="dossier-body" data-modal-body></div>
+    </div>
+  </div>
+
+  <script src="./js/case-studies-data.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
