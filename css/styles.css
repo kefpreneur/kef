@@ -608,11 +608,12 @@ ul, ol {
 }
 
 .hero-lead {
-  font-size: clamp(1.02rem, 1.45vw, 1.18rem);
+  font-size: clamp(0.98rem, 1.3vw, 1.1rem);
   color: var(--ink-600);
-  max-width: 640px;
+  max-width: 720px;
   margin: 0 auto 30px;
-  line-height: 1.68;
+  line-height: 1.72;
+  text-wrap: balance;
 }
 
 .hero-actions {
