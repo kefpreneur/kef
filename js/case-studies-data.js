@@ -354,7 +354,7 @@ window.KEF_CASE_STUDIES = [
       { metric: 'Consistent Voice', label: 'Unified narrative from blog to landing page' }
     ],
     outcomeNote:
-      'Independent campaign showcase modeled on Kef’s 200K+ view technical writing methodology.',
+      'Independent campaign showcase modeled on Kef’s 2M+ view technical writing methodology.',
     deliverables: [
       'Product Overview & Feature-Focused Articles',
       'Practical Use-Case & Product Comparison Pieces',
