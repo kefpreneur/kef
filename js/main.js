@@ -545,4 +545,37 @@
   document.querySelectorAll('[data-year]').forEach((el) => {
     el.textContent = new Date().getFullYear();
   });
+
+  /* ------------------------------------------------------------------------
+     10. GTM dataLayer Activity & Conversion Tracking
+  ------------------------------------------------------------------------ */
+  function trackEvent(eventName, payload) {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push(Object.assign({ event: eventName }, payload || {}));
+  }
+
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('a');
+    if (link) {
+      const href = link.getAttribute('href') || '';
+      if (href.includes('calendly.com')) {
+        trackEvent('calendly_click', { cta_text: link.textContent.trim(), page_path: window.location.pathname });
+      } else if (link.classList.contains('partner-card')) {
+        const nameEl = link.querySelector('.partner-name');
+        trackEvent('partner_post_click', { partner_name: nameEl ? nameEl.textContent.trim() : href });
+      } else if (href.includes('contact/?service=')) {
+        trackEvent('service_cta_click', { cta_text: link.textContent.trim(), target_url: href });
+      }
+    }
+
+    const caseBtn = e.target.closest('[data-open-case]');
+    if (caseBtn) {
+      trackEvent('case_study_open', { case_study_id: caseBtn.getAttribute('data-open-case') });
+    }
+
+    const loomBtn = e.target.closest('[data-loom-play]');
+    if (loomBtn) {
+      trackEvent('loom_video_play', { page_path: window.location.pathname });
+    }
+  });
 })();

@@ -23,8 +23,23 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="../css/styles.css" />
+
+  <!-- Google Tag Manager -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-M8SWMZ9H');
+  </script>
+  <!-- End Google Tag Manager -->
 </head>
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M8SWMZ9H" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
 
   <!-- Sticky Subpage Header -->
   <header class="site-header sticky-subpage">
@@ -324,6 +339,12 @@
       formElement: '#kef-inquiry-form',
       formId: 'mkjbypza',
       onSuccess: function () {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+          event: 'enquiry_form_submitted',
+          service_required: (document.getElementById('service') && document.getElementById('service').value) || '',
+          project_budget: (document.getElementById('budget') && document.getElementById('budget').value) || ''
+        });
         var box = document.getElementById('form-success-banner');
         if (box) {
           box.innerHTML = '<strong>Enquiry received — thank you!</strong><br />I’ll review your project details and follow up via your preferred contact method shortly. Want to speak sooner? <a href="https://calendly.com/kefpreneur/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline; font-weight:700;">Book a Free Discovery Call here</a>.';
