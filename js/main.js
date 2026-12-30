@@ -519,6 +519,146 @@
   }
 
   /* ------------------------------------------------------------------------
+     7b. Advertise Page — Package Picker + Form Validation (Formspree mkjbypza)
+  ------------------------------------------------------------------------ */
+  const advertiseForm = document.getElementById('kef-advertise-form');
+  if (advertiseForm) {
+    const pkgSelect = advertiseForm.querySelector('#adv-package');
+    const advMsg = advertiseForm.querySelector('#adv-details');
+    const advCharCounter = document.querySelector('[data-adv-char-count]');
+    const advSubmitBtn = advertiseForm.querySelector('[data-fs-submit-btn]');
+    const advErrorBanner = document.getElementById('advertise-error-banner');
+    const advSuccessBanner = document.getElementById('advertise-success-banner');
+
+    // Package select buttons scroll smoothly to form and pre-select package
+    document.querySelectorAll('[data-pick-package]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const chosen = btn.getAttribute('data-pick-package');
+        if (pkgSelect && chosen) {
+          pkgSelect.value = chosen;
+        }
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: 'advertise_package_select', package_name: chosen });
+        const formAnchor = document.getElementById('advertise-enquiry');
+        if (formAnchor) {
+          formAnchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+        setTimeout(() => {
+          const nameInput = document.getElementById('adv-name');
+          if (nameInput) nameInput.focus();
+        }, 450);
+      });
+    });
+
+    if (advMsg && advCharCounter) {
+      const updateAdvCount = () => {
+        advCharCounter.textContent = `${advMsg.value.length} / 2000 characters`;
+      };
+      advMsg.addEventListener('input', updateAdvCount);
+      updateAdvCount();
+    }
+
+    function setAdvError(field, msg) {
+      const errEl = advertiseForm.querySelector(`[data-client-error="${field.id}"]`);
+      field.setAttribute('aria-invalid', msg ? 'true' : 'false');
+      if (errEl) errEl.textContent = msg || '';
+    }
+
+    function validateAdvField(field) {
+      if (field.type === 'checkbox') {
+        if (field.required && !field.checked) {
+          setAdvError(field, 'Please confirm permission so I can reply to your enquiry.');
+          return false;
+        }
+        setAdvError(field, '');
+        return true;
+      }
+
+      const val = field.value.trim();
+      if (field.required && !val) {
+        setAdvError(field, 'This field is required.');
+        return false;
+      }
+      if (field.type === 'email' && val && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
+        setAdvError(field, 'Please enter a valid work email address.');
+        return false;
+      }
+      if (field.type === 'url' && val && !/^https?:\/\/.+\..+/.test(val)) {
+        setAdvError(field, 'Please enter a full URL starting with https://');
+        return false;
+      }
+      if (field.id === 'adv-details' && val.length < 20) {
+        setAdvError(field, 'Please share at least 20 characters about your product and goals.');
+        return false;
+      }
+      setAdvError(field, '');
+      return true;
+    }
+
+    const advFields = Array.from(advertiseForm.querySelectorAll('input:not([name="_gotcha"]):not([type="hidden"]), select, textarea'));
+    advFields.forEach((f) => {
+      f.addEventListener('blur', () => validateAdvField(f));
+      f.addEventListener('input', () => {
+        if (f.getAttribute('aria-invalid') === 'true') validateAdvField(f);
+      });
+    });
+
+    advertiseForm.addEventListener(
+      'submit',
+      (e) => {
+        const hp = advertiseForm.querySelector('input[name="_gotcha"]');
+        if (hp && hp.value.trim() !== '') {
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          return;
+        }
+        let ok = true;
+        advFields.forEach((f) => {
+          if (!validateAdvField(f)) ok = false;
+        });
+        if (!ok) {
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          const firstBad = advertiseForm.querySelector('[aria-invalid="true"]');
+          if (firstBad) firstBad.focus();
+          return;
+        }
+        if (advSubmitBtn) {
+          advSubmitBtn.dataset.originalLabel = advSubmitBtn.textContent;
+          advSubmitBtn.textContent = 'Sending Partnership Enquiry...';
+        }
+      },
+      true
+    );
+
+    if (advSuccessBanner) {
+      const obs = new MutationObserver(() => {
+        if (advSuccessBanner.textContent.trim().length > 0) {
+          advSuccessBanner.classList.add('visible');
+          advertiseForm.reset();
+          if (advSubmitBtn && advSubmitBtn.dataset.originalLabel) {
+            advSubmitBtn.textContent = advSubmitBtn.dataset.originalLabel;
+          }
+          advSuccessBanner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      });
+      obs.observe(advSuccessBanner, { childList: true, subtree: true, characterData: true });
+    }
+
+    if (advErrorBanner) {
+      const obsErr = new MutationObserver(() => {
+        if (advErrorBanner.textContent.trim().length > 0) {
+          advErrorBanner.classList.add('visible');
+          if (advSubmitBtn && advSubmitBtn.dataset.originalLabel) {
+            advSubmitBtn.textContent = advSubmitBtn.dataset.originalLabel;
+          }
+        }
+      });
+      obsErr.observe(advErrorBanner, { childList: true, subtree: true, characterData: true });
+    }
+  }
+
+  /* ------------------------------------------------------------------------
      8. Smooth Scroll Reveal Animations
   ------------------------------------------------------------------------ */
   const revealEls = document.querySelectorAll('.reveal');

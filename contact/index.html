@@ -58,6 +58,7 @@
           <a href="../#about" class="nav-link">About</a>
           <a href="../#services" class="nav-link">Services</a>
           <a href="../case-studies/" class="nav-link">Case Studies</a>
+          <a href="../advertise/" class="nav-link">Advertise</a>
           <a href="../faq/" class="nav-link">FAQ</a>
           <a href="./" class="nav-link active">Contact</a>
         </nav>
@@ -88,6 +89,7 @@
         <a href="../#about">About</a>
         <a href="../#services">Services &amp; Pricing</a>
         <a href="../case-studies/">Case Studies</a>
+        <a href="../advertise/">Advertise &amp; Brand Deals</a>
         <a href="../faq/">Full FAQ</a>
         <a href="./">Contact</a>
         <a href="../privacy/">Privacy Policy</a>
@@ -116,9 +118,13 @@
 
         <!-- Formspree Vanilla JS (Ajax) Inquiry Form -->
         <div class="form-card">
+          <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:22px; padding-bottom:18px; border-bottom:1px solid var(--border-subtle);">
+            <span class="filter-tab active" style="cursor:default;">Client Services Enquiry</span>
+            <a href="../advertise/#advertise-enquiry" class="filter-tab">Advertise / Brand Deals &amp; Sponsorships →</a>
+          </div>
           <h2 style="font-size:24px; font-weight:800; margin-bottom:6px;">Project Enquiry Form</h2>
           <p style="font-size:14.5px; color:var(--ink-500); margin-bottom:24px;">
-            Fields marked with <span class="req">*</span> are required. Please avoid sharing passwords, API keys, or confidential credentials in this form.
+            For Business Automation, AI Assistants, Technical Documentation, API Docs &amp; Product Tutorials. Fields marked with <span class="req">*</span> are required—please avoid sharing passwords, API keys, or confidential credentials.
           </p>
 
           <!-- Formspree AJAX Status Containers -->
@@ -132,8 +138,9 @@
               <input type="text" id="website-hp" name="_gotcha" tabindex="-1" autocomplete="off" />
             </div>
 
-            <!-- Formspree email subject helper -->
-            <input type="hidden" name="_subject" value="New Project Enquiry — Kefpreneur Website" />
+            <!-- Formspree purpose & subject separation from Brand Deals -->
+            <input type="hidden" name="enquiry_type" value="Client Consulting Service" />
+            <input type="hidden" name="_subject" value="[CLIENT SERVICE] New Project Enquiry — Kefpreneur" />
 
             <div class="form-grid">
               <!-- 1. Full Name -->
@@ -324,6 +331,7 @@
         <span>© <span data-year>2026</span> Kefpreneur · 6B Ogidi Street, Abakaliki, Nigeria.</span>
         <div style="display:flex; gap:18px; flex-wrap:wrap;">
           <a href="../">Home</a>
+          <a href="../advertise/">Advertise</a>
           <a href="../faq/">FAQ</a>
           <a href="../case-studies/">Case Studies</a>
           <a href="../privacy/">Privacy Policy</a>
