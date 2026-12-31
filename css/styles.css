@@ -413,13 +413,13 @@ ul, ol {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 2px;
 }
 
 .nav-link {
-  padding: 9px 14px;
+  padding: 8px 11px;
   border-radius: var(--radius-pill);
-  font-size: 14.5px;
+  font-size: 14px;
   font-weight: 500;
   color: var(--ink-700);
   transition: background-color var(--transition), color var(--transition);
@@ -429,6 +429,7 @@ ul, ol {
   background: transparent;
   border: none;
   cursor: pointer;
+  white-space: nowrap;
 }
 
 .nav-link:hover,
@@ -2179,6 +2180,94 @@ ul, ol {
 }
 
 /* ==========================================================================
+   Newsletter Section & Substack Embed Widget
+   ========================================================================== */
+.newsletter-split {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.newsletter-kicker {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ink-900);
+  margin-bottom: 12px;
+}
+
+.newsletter-box {
+  background: linear-gradient(135deg, #ffffff 0%, var(--brand-ice-100) 100%);
+  border: 1px solid var(--brand-ice-300);
+  border-radius: var(--radius-xl);
+  padding: 42px;
+  box-shadow: var(--shadow-md);
+}
+
+.substack-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 20px;
+  box-shadow: var(--shadow-md);
+}
+
+.substack-card-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.substack-card-head strong {
+  display: block;
+  font-size: 15.5px;
+  font-weight: 800;
+  color: var(--ink-900);
+  line-height: 1.25;
+}
+
+.substack-card-head span {
+  display: block;
+  font-size: 12.5px;
+  color: var(--ink-500);
+}
+
+.substack-embed-wrap {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  background: #ffffff;
+}
+
+.substack-embed-wrap iframe {
+  display: block;
+  width: 100%;
+}
+
+.substack-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 12.5px;
+  color: var(--ink-500);
+}
+
+.substack-card-foot a {
+  color: var(--ink-900);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ==========================================================================
    Final Conversion CTA Banner
    ========================================================================== */
 .cta-banner {
@@ -2653,6 +2742,7 @@ textarea.form-control {
     transform: none;
   }
   .about-grid,
+  .newsletter-split,
   .terms-grid,
   .tracks-grid,
   .case-grid,
@@ -2712,6 +2802,7 @@ textarea.form-control {
     grid-template-columns: 1fr;
   }
   .terms-box,
+  .newsletter-box,
   .form-card,
   .prose-card,
   .cta-banner {

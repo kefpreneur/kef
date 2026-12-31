@@ -41,6 +41,7 @@ Official business website for **Kef (Kefpreneur)** — live at **[https://kefpre
 | :--- | :--- | :--- |
 | `/` | `index.html` | Main landing page — Hero, Trusted By (12 AI & SaaS logos), About + Loom Intro Video, Services (11 packages across 4 categories), How I Work, Case Studies, Ongoing Projects, Tech Stack, Testimonials, Top-10 FAQs |
 | `/advertise/` | `advertise/index.html` | Brand deals, sponsorships, advert packages, partnership terms, Trusted By showcase, and dedicated Partnership Enquiry Form |
+| `/newsletter/` | `newsletter/index.html` | **From AI to Action** — The Practical AI &amp; Automation Brief (embedded Substack widget &amp; weekly signup) |
 | `/case-studies/` | `case-studies/index.html` | Library of 8 Independent Project case studies structured as 8-section consulting engagements |
 | `/faq/` | `faq/index.html` | Complete 28-question FAQ directory across 4 filterable categories |
 | `/contact/` | `contact/index.html` | Client Services Enquiry Form (Formspree AJAX), Free Discovery Call booking, and direct contact details |

@@ -700,6 +700,8 @@
       const href = link.getAttribute('href') || '';
       if (href.includes('calendly.com')) {
         trackEvent('calendly_click', { cta_text: link.textContent.trim(), page_path: window.location.pathname });
+      } else if (href.includes('fromkef.substack.com')) {
+        trackEvent('newsletter_substack_click', { cta_text: link.textContent.trim(), page_path: window.location.pathname });
       } else if (link.classList.contains('partner-card')) {
         const nameEl = link.querySelector('.partner-name');
         trackEvent('partner_post_click', { partner_name: nameEl ? nameEl.textContent.trim() : href });
