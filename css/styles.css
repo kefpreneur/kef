@@ -609,11 +609,11 @@ ul, ol {
 }
 
 .hero-lead {
-  font-size: clamp(0.98rem, 1.3vw, 1.1rem);
+  font-size: clamp(1.02rem, 1.38vw, 1.15rem);
   color: var(--ink-600);
-  max-width: 720px;
+  max-width: 680px;
   margin: 0 auto 30px;
-  line-height: 1.72;
+  line-height: 1.68;
   text-wrap: balance;
 }
 
